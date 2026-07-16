@@ -1,1 +1,6 @@
-# teste-c91b13fb
+# teste
+
+## Estrutura
+
+- `backend/` — API Java Spring Boot
+- `frontend/` — App React
